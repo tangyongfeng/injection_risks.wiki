@@ -5,9 +5,14 @@ This article provides an in-depth look at SQL Injection vulnerabilities, one of 
 Read the full article [here](https://github.com/tangyongfeng/injection_risks/wiki/Understanding-SQL-Injection-Vulnerabilities:-A-Comprehensive-Guide).
 # Verständnis von SQL-Injection-Schwachstellen: Ein umfassender Leitfaden
 
+
+
+
 Dieser Artikel bietet einen detaillierten Einblick in SQL-Injection-Schwachstellen, eine der kritischsten Sicherheitsbedrohungen in heutigen Webanwendungen. Erfahren Sie mehr über die Mechanismen, Auswirkungen und Präventionsstrategien von SQLi.
 
 Lesen Sie den vollständigen Artikel [hier](https://github.com/tangyongfeng/injection_risks/wiki/Verst%C3%A4ndnis-von-SQL%E2%80%90Injection%E2%80%90Schwachstellen:-Ein-umfassender-Leitfaden).
+
+
 
 
 # 理解SQL注入漏洞：全面指南
